@@ -3,7 +3,7 @@ jobs:
     if: ${{ !endsWith(github.actor, '[bot]') }}
     runs-on: ubuntu-latest
     steps:
-      - uses: github/accessibility-alt-text-bot@9b4b0e03eefd10cfafc676d9b67068ec30b68e90 # v1.7.0
+      - uses: github/accessibility-alt-text-bot@8eef6807e5c0eacef07e92b901307db31dced306 # v1.8.0
 
 name: Accessibility Alt Text Bot
 
